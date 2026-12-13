@@ -1,5 +1,5 @@
 body {
-  background-color: #dfcdbb;
+  background-color: #e2f8e9;
   margin: 0;
   padding: 20px;
 }
@@ -13,14 +13,14 @@ body {
 }
 
 .prep-time {
-  background-color: #fff7fc;
+  background-color: #c3fcd8;
   padding: 24px;
   border-radius: 12px;
   margin: 24px 0;
 }
 
 .prep-time h2 {
-  color: #912156;
+  color: #8b2cff;
   font-size: 20px;
   margin-top: 0;
   margin-bottom: 12px;
@@ -41,7 +41,7 @@ body {
 }
 
 .prep-time li::marker {
-  color: #7a284e;
+  color: #8b2cff;
 }
 
 .divider {
@@ -50,17 +50,28 @@ body {
   margin: 24px 0;
 }
 
-.nutrition-row {
-  display: flex;
-  padding: 12px 32px;
+.nutrition-table h1, h2, strong{
+  color: #8b2cff;
+}
+
+.nutrition-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nutrition-table tr {
   border-bottom: 1px solid #e0e0e0;
 }
 
-.nutrition-row:last-child {
+.nutrition-table tr:last-child {
   border-bottom: none;
 }
 
-.nutrition-row span,
-.nutrition-row strong {
+.nutrition-table td {
   width: 50%;
+  padding: 12px 0;
+}
+
+.nutrition-table td:first-child {
+  padding-left: 32px;
 }
