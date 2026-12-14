@@ -1,7 +1,12 @@
 body {
-  background-color: #e2f8e9;
+  background-color: #d3f9df;
   margin: 0;
   padding: 20px;
+
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #434343;
 }
 
 .card {
@@ -10,6 +15,11 @@ body {
   margin: 40px auto;
   padding: 40px;
   border-radius: 24px;
+}
+
+.ingredients li::marker {
+  color: #8b2cff;
+
 }
 
 .prep-time {
@@ -50,7 +60,9 @@ body {
   margin: 24px 0;
 }
 
-.nutrition-table h1, h2, strong{
+h1,
+h2, 
+strong{
   color: #8b2cff;
 }
 
